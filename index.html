@@ -1,0 +1,555 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="iApple Store — Tienda premium de iPhones y accesorios. Diseño moderno, calidad premium." />
+  <title>iApple Store — Premium iPhone Experience</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ==================== NAVBAR ==================== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="#inicio" class="nav-logo" id="nav-logo-link">
+        <span class="logo-icon">&#63743;</span> iApple
+      </a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#inicio" class="nav-link active" data-section="inicio">Inicio</a></li>
+        <li><a href="#iphones" class="nav-link" data-section="iphones">iPhone</a></li>
+        <li><a href="#comparar" class="nav-link" data-section="comparar">Comparar</a></li>
+        <li><a href="#accesorios" class="nav-link" data-section="accesorios">Accesorios</a></li>
+        <li><a href="#soporte" class="nav-link" data-section="soporte">Soporte</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="cart-btn" id="cart-btn" aria-label="Abrir carrito">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/>
+            <line x1="3" y1="6" x2="21" y2="6"/>
+            <path d="M16 10a4 4 0 01-8 0"/>
+          </svg>
+          <span class="cart-count" id="cart-count">0</span>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="inicio">
+    <div class="hero-bg" id="hero-bg"></div>
+    <div class="hero-content" id="hero-content">
+      <p class="hero-eyebrow reveal-up">Nuevo — iPhone 16 Pro Max</p>
+      <h1 class="hero-title reveal-up delay-1">La cámara.<br>Reinventada.</h1>
+      <p class="hero-subtitle reveal-up delay-2">Titanio de grado aeroespacial. Chip A18 Pro.<br>Sistema de cámara más avanzado jamás creado.</p>
+      <div class="hero-actions reveal-up delay-3">
+        <button class="btn-primary" id="hero-buy-btn">Comprar ahora</button>
+        <button class="btn-ghost" id="hero-details-btn">Ver detalles</button>
+      </div>
+    </div>
+    <div class="hero-phone-wrap" id="hero-phone-wrap">
+      <div class="iphone-mockup hero-mockup reveal-scale">
+        <!-- iPhone SVG Mockup -->
+        <svg viewBox="0 0 240 480" xmlns="http://www.w3.org/2000/svg" class="phone-svg">
+          <defs>
+            <linearGradient id="bodyGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#2a2a2a"/>
+              <stop offset="50%" stop-color="#1a1a1a"/>
+              <stop offset="100%" stop-color="#111"/>
+            </linearGradient>
+            <linearGradient id="screenGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#0a0f1e"/>
+              <stop offset="100%" stop-color="#020508"/>
+            </linearGradient>
+            <linearGradient id="shineGrad" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="rgba(255,255,255,0.18)"/>
+              <stop offset="100%" stop-color="rgba(255,255,255,0)"/>
+            </linearGradient>
+            <linearGradient id="heroScreenGrad" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="#0d1b2a"/>
+              <stop offset="40%" stop-color="#1a3a5c"/>
+              <stop offset="100%" stop-color="#0a0f1e"/>
+            </linearGradient>
+            <filter id="phoneShadow" x="-20%" y="-10%" width="140%" height="130%">
+              <feDropShadow dx="0" dy="20" stdDeviation="25" flood-color="rgba(0,0,0,0.5)"/>
+            </filter>
+          </defs>
+          <!-- Body -->
+          <rect x="10" y="5" width="220" height="470" rx="38" ry="38" fill="url(#bodyGrad)" filter="url(#phoneShadow)"/>
+          <!-- Screen bezel -->
+          <rect x="18" y="14" width="204" height="452" rx="32" ry="32" fill="#0a0a0a"/>
+          <!-- Screen -->
+          <rect x="22" y="18" width="196" height="444" rx="29" ry="29" fill="url(#heroScreenGrad)"/>
+          <!-- Dynamic Island -->
+          <rect x="85" y="28" width="70" height="22" rx="11" fill="#000"/>
+          <!-- Screen shine -->
+          <rect x="22" y="18" width="196" height="444" rx="29" ry="29" fill="url(#shineGrad)" opacity="0.5"/>
+          <!-- Fake screen content -->
+          <text x="120" y="95" text-anchor="middle" fill="rgba(255,255,255,0.9)" font-size="11" font-family="Inter,sans-serif" font-weight="300">9:41</text>
+          <text x="120" y="115" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="8" font-family="Inter,sans-serif">Lunes, 19 de mayo</text>
+          <!-- Camera icons on screen -->
+          <circle cx="120" cy="220" r="42" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+          <circle cx="120" cy="220" r="28" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+          <circle cx="120" cy="220" r="14" fill="rgba(100,180,255,0.15)" stroke="rgba(100,180,255,0.3)" stroke-width="1"/>
+          <!-- Glowing dot -->
+          <circle cx="120" cy="220" r="5" fill="#4db8ff" opacity="0.8"/>
+          <!-- Bottom app icons row -->
+          <rect x="38" y="380" width="36" height="36" rx="8" fill="rgba(255,255,255,0.08)"/>
+          <rect x="84" y="380" width="36" height="36" rx="8" fill="rgba(255,255,255,0.08)"/>
+          <rect x="130" y="380" width="36" height="36" rx="8" fill="rgba(255,255,255,0.08)"/>
+          <rect x="176" y="380" width="36" height="36" rx="8" fill="rgba(255,255,255,0.08)"/>
+          <!-- Home bar -->
+          <rect x="90" y="440" width="60" height="4" rx="2" fill="rgba(255,255,255,0.3)"/>
+          <!-- Side buttons -->
+          <rect x="4" y="100" width="4" height="28" rx="2" fill="#333"/>
+          <rect x="4" y="138" width="4" height="48" rx="2" fill="#333"/>
+          <rect x="4" y="196" width="4" height="48" rx="2" fill="#333"/>
+          <rect x="232" y="130" width="4" height="68" rx="2" fill="#333"/>
+          <!-- Camera bump -->
+          <rect x="28" y="35" width="0" height="0" rx="12" fill="none"/>
+        </svg>
+        <div class="phone-glow"></div>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Desliza para explorar</span>
+      <div class="scroll-arrow"></div>
+    </div>
+  </section>
+
+  <!-- ==================== DASHBOARD ==================== -->
+  <section class="section dashboard-section" id="dashboard">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal-up">Métricas en vivo</p>
+        <h2 class="section-title reveal-up">Panel de rendimiento</h2>
+        <p class="section-subtitle reveal-up">Datos simulados — actualización mensual</p>
+      </div>
+
+      <!-- Filter -->
+      <div class="dashboard-filters reveal-up">
+        <button class="filter-btn active" data-period="enero">Enero</button>
+        <button class="filter-btn" data-period="febrero">Febrero</button>
+        <button class="filter-btn" data-period="marzo">Marzo</button>
+        <button class="filter-btn" data-period="abril">Abril</button>
+        <button class="filter-btn" data-period="mayo">Mayo</button>
+      </div>
+
+      <!-- KPI Cards -->
+      <div class="kpi-grid reveal-up">
+        <div class="kpi-card">
+          <div class="kpi-icon kpi-icon--blue">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+          </div>
+          <div class="kpi-info">
+            <p class="kpi-label">Ventas del mes</p>
+            <p class="kpi-value counter" data-target="1248350">$0</p>
+            <p class="kpi-delta up">+18.4% vs mes anterior</p>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon kpi-icon--green">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><circle cx="12" cy="12" r="2"/></svg>
+          </div>
+          <div class="kpi-info">
+            <p class="kpi-label">Pedidos activos</p>
+            <p class="kpi-value counter" data-target="342">0</p>
+            <p class="kpi-delta up">+7 nuevos hoy</p>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon kpi-icon--purple">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <div class="kpi-info">
+            <p class="kpi-label">Clientes registrados</p>
+            <p class="kpi-value counter" data-target="8943">0</p>
+            <p class="kpi-delta up">+234 este mes</p>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon kpi-icon--gold">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+          </div>
+          <div class="kpi-info">
+            <p class="kpi-label">Modelo favorito</p>
+            <p class="kpi-value kpi-text">16 Pro Max</p>
+            <p class="kpi-delta up">38% de ventas totales</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Charts + Ranking -->
+      <div class="dashboard-grid">
+        <!-- Sales Chart -->
+        <div class="dashboard-card chart-card reveal-left">
+          <div class="card-header">
+            <h3>Tendencia de ventas</h3>
+            <span class="card-badge up">+22% anual</span>
+          </div>
+          <div class="chart-container" id="sales-chart">
+            <!-- Chart rendered by JS -->
+          </div>
+          <div class="chart-legend">
+            <span class="legend-dot" style="background:#4db8ff"></span> 2024
+            <span class="legend-dot" style="background:#a78bfa; margin-left:16px"></span> 2025
+          </div>
+        </div>
+
+        <!-- Top Models -->
+        <div class="dashboard-card ranking-card reveal-right">
+          <div class="card-header">
+            <h3>Ranking de ventas</h3>
+            <span class="card-badge">Top modelos</span>
+          </div>
+          <div class="ranking-list" id="ranking-list">
+            <!-- Rendered by JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- Bottom row -->
+      <div class="dashboard-bottom reveal-up">
+        <!-- Most Used -->
+        <div class="dashboard-card">
+          <div class="card-header">
+            <h3>Modelos más usados</h3>
+          </div>
+          <div class="usage-list" id="usage-list"></div>
+        </div>
+
+        <!-- Activity Feed -->
+        <div class="dashboard-card activity-card">
+          <div class="card-header">
+            <h3>Actividad reciente</h3>
+            <span class="live-dot"></span>
+          </div>
+          <ul class="activity-feed" id="activity-feed"></ul>
+        </div>
+
+        <!-- Accessories Most Bought -->
+        <div class="dashboard-card">
+          <div class="card-header">
+            <h3>Accesorios top</h3>
+          </div>
+          <div class="accessory-bars" id="accessory-bars"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== IPHONES ==================== -->
+  <section class="section" id="iphones">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal-up">Colección 2024–2025</p>
+        <h2 class="section-title reveal-up">Elige tu iPhone</h2>
+        <p class="section-subtitle reveal-up">Cada modelo diseñado para un nivel distinto de experiencia.</p>
+      </div>
+
+      <!-- Filters -->
+      <div class="product-filters reveal-up">
+        <button class="filter-btn active" data-filter="all" id="filter-all">Todos</button>
+        <button class="filter-btn" data-filter="16" id="filter-16">iPhone 16</button>
+        <button class="filter-btn" data-filter="15" id="filter-15">iPhone 15</button>
+        <button class="filter-btn" data-filter="pro" id="filter-pro">Pro</button>
+      </div>
+
+      <div class="products-grid" id="products-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FUTURE SECTION ==================== -->
+  <section class="section future-section" id="future">
+    <div class="future-bg" id="future-bg"></div>
+    <div class="container">
+      <div class="future-content reveal-up">
+        <p class="section-eyebrow">Tecnología</p>
+        <h2 class="future-title">Diseñado para<br><span class="gradient-text">el futuro.</span></h2>
+        <p class="future-subtitle">Chip A18 Pro con motor neuronal de última generación. Inteligencia en cada píxel.</p>
+        <div class="future-stats">
+          <div class="future-stat">
+            <span class="stat-num">40%</span>
+            <span class="stat-label">más rápido que la generación anterior</span>
+          </div>
+          <div class="future-stat">
+            <span class="stat-num">4K</span>
+            <span class="stat-label">video en cámara frontal con estabilización</span>
+          </div>
+          <div class="future-stat">
+            <span class="stat-num">29h</span>
+            <span class="stat-label">de reproducción de video</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== COMPARADOR ==================== -->
+  <section class="section" id="comparar">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal-up">Comparativa</p>
+        <h2 class="section-title reveal-up">Compara modelos</h2>
+        <p class="section-subtitle reveal-up">Elige dos modelos y descubre sus diferencias.</p>
+      </div>
+
+      <div class="comparator reveal-up">
+        <div class="comparator-selects">
+          <div class="select-wrap">
+            <label>Modelo A</label>
+            <select id="compare-a">
+              <option value="iphone16promax">iPhone 16 Pro Max</option>
+              <option value="iphone16pro">iPhone 16 Pro</option>
+              <option value="iphone16plus">iPhone 16 Plus</option>
+              <option value="iphone16">iPhone 16</option>
+              <option value="iphone15pro">iPhone 15 Pro</option>
+              <option value="iphone15">iPhone 15</option>
+            </select>
+          </div>
+          <div class="vs-badge">VS</div>
+          <div class="select-wrap">
+            <label>Modelo B</label>
+            <select id="compare-b">
+              <option value="iphone16pro">iPhone 16 Pro</option>
+              <option value="iphone16promax">iPhone 16 Pro Max</option>
+              <option value="iphone16plus">iPhone 16 Plus</option>
+              <option value="iphone16">iPhone 16</option>
+              <option value="iphone15pro">iPhone 15 Pro</option>
+              <option value="iphone15">iPhone 15</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="compare-table" id="compare-table">
+          <!-- Rendered by JS -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== ACCESORIOS ==================== -->
+  <section class="section" id="accesorios">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal-up">Completa tu experiencia</p>
+        <h2 class="section-title reveal-up">Accesorios</h2>
+        <p class="section-subtitle reveal-up">Diseñados para complementar tu iPhone a la perfección.</p>
+      </div>
+      <div class="accessories-grid" id="accessories-grid">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SOPORTE ==================== -->
+  <section class="section support-section" id="soporte">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-eyebrow reveal-up">Estamos aquí</p>
+        <h2 class="section-title reveal-up">Soporte Premium</h2>
+        <p class="section-subtitle reveal-up">Tu satisfacción es nuestra prioridad.</p>
+      </div>
+      <div class="support-grid reveal-up">
+        <div class="support-card">
+          <div class="support-icon">🛡️</div>
+          <h3>Garantía</h3>
+          <p>12 meses de garantía oficial en todos los productos. Cobertura completa por defectos de fabricación.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-icon">🚚</div>
+          <h3>Envíos</h3>
+          <p>Envío gratuito en pedidos mayores a $999. Entrega en 24–48h con seguimiento en tiempo real.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-icon">🔄</div>
+          <h3>Cambios</h3>
+          <p>30 días para cambios o devoluciones sin preguntas. Proceso simple y sin complicaciones.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-icon">💳</div>
+          <h3>Financiamiento</h3>
+          <p>Hasta 24 meses sin intereses con tarjeta. Aprobación instantánea en línea.</p>
+        </div>
+        <div class="support-card">
+          <div class="support-icon">💬</div>
+          <h3>WhatsApp</h3>
+          <p>Atención personalizada por WhatsApp las 24 horas. Respuesta en menos de 5 minutos.</p>
+          <a href="https://wa.me/1234567890" class="support-link" target="_blank">Chatear ahora →</a>
+        </div>
+        <div class="support-card">
+          <div class="support-icon">🔧</div>
+          <h3>Servicio Técnico</h3>
+          <p>Centros de servicio certificados en todo el país. Diagnóstico gratuito en tienda.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#inicio" class="footer-logo">&#63743; iApple</a>
+          <p class="footer-tagline">El futuro en tus manos.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Twitter" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/></svg>
+            </a>
+            <a href="#" aria-label="YouTube" class="social-btn">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Tienda</h4>
+          <ul>
+            <li><a href="#iphones">iPhone</a></li>
+            <li><a href="#accesorios">Accesorios</a></li>
+            <li><a href="#comparar">Comparar</a></li>
+            <li><a href="#">Ofertas</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Empresa</h4>
+          <ul>
+            <li><a href="#">Nosotros</a></li>
+            <li><a href="#">Empleo</a></li>
+            <li><a href="#">Prensa</a></li>
+            <li><a href="#">Inversores</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacidad</a></li>
+            <li><a href="#">Términos de uso</a></li>
+            <li><a href="#">Cookies</a></li>
+            <li><a href="#">Accesibilidad</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Soporte</h4>
+          <ul>
+            <li><a href="#soporte">Centro de ayuda</a></li>
+            <li><a href="#">Estado del pedido</a></li>
+            <li><a href="#">Garantía</a></li>
+            <li><a href="https://wa.me/1234567890" target="_blank">WhatsApp</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>Copyright &copy; 2025 iApple Store. Todos los derechos reservados.</p>
+        <p class="footer-disclaimer">iApple es un proyecto visual inspirado en tiendas premium. No afiliado oficialmente a Apple Inc.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ==================== PRODUCT MODAL ==================== -->
+  <div class="modal-overlay" id="product-modal" role="dialog" aria-modal="true" aria-label="Detalle del producto">
+    <div class="modal-box">
+      <button class="modal-close" id="modal-close" aria-label="Cerrar">&times;</button>
+      <div class="modal-inner" id="modal-inner">
+        <!-- Rendered by JS -->
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== CART DRAWER ==================== -->
+  <div class="cart-overlay" id="cart-overlay"></div>
+  <aside class="cart-drawer" id="cart-drawer" role="complementary" aria-label="Carrito de compras">
+    <div class="cart-header">
+      <h2>Tu carrito</h2>
+      <button class="cart-close-btn" id="cart-close" aria-label="Cerrar carrito">&times;</button>
+    </div>
+    <div class="cart-items" id="cart-items">
+      <!-- Rendered by JS -->
+    </div>
+    <div class="cart-footer" id="cart-footer">
+      <!-- Rendered by JS -->
+    </div>
+  </aside>
+
+  <!-- ==================== CHECKOUT MODAL ==================== -->
+  <div class="modal-overlay" id="checkout-modal" role="dialog" aria-modal="true" aria-label="Checkout">
+    <div class="modal-box modal-box--checkout">
+      <button class="modal-close" id="checkout-close" aria-label="Cerrar">&times;</button>
+      <div class="checkout-inner">
+        <div class="checkout-header">
+          <p class="section-eyebrow">Finalizar compra</p>
+          <h2>Tus datos</h2>
+        </div>
+        <form class="checkout-form" id="checkout-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-name">Nombre completo</label>
+              <input type="text" id="cf-name" placeholder="Juan García" required />
+            </div>
+            <div class="form-group">
+              <label for="cf-email">Email</label>
+              <input type="email" id="cf-email" placeholder="juan@email.com" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-phone">Teléfono</label>
+              <input type="tel" id="cf-phone" placeholder="+1 555 000 0000" required />
+            </div>
+            <div class="form-group">
+              <label for="cf-address">Dirección</label>
+              <input type="text" id="cf-address" placeholder="Calle, número, ciudad" required />
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="cf-delivery">Método de entrega</label>
+              <select id="cf-delivery">
+                <option value="standard">Estándar (3–5 días) — Gratis</option>
+                <option value="express">Express (24h) — $9.99</option>
+                <option value="pickup">Recoger en tienda — Gratis</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="cf-payment">Método de pago</label>
+              <select id="cf-payment">
+                <option value="card">Tarjeta de crédito/débito</option>
+                <option value="paypal">PayPal (simulado)</option>
+                <option value="transfer">Transferencia bancaria</option>
+                <option value="financing">Financiamiento 24 meses</option>
+              </select>
+            </div>
+          </div>
+          <div class="checkout-summary" id="checkout-summary"></div>
+          <button type="submit" class="btn-primary btn-full" id="checkout-submit">
+            Confirmar pedido
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SUCCESS MODAL ==================== -->
+  <div class="modal-overlay" id="success-modal" role="dialog" aria-modal="true">
+    <div class="modal-box modal-box--success">
+      <div class="success-icon">✓</div>
+      <h2>¡Pedido registrado!</h2>
+      <p>Tu pedido ha sido procesado correctamente. Recibirás una confirmación en tu email.</p>
+      <p class="order-number" id="order-number"></p>
+      <button class="btn-primary" id="success-close">Volver a la tienda</button>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
